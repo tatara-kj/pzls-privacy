@@ -7,155 +7,17 @@
   <title>Polityka prywatności — Aplikacja PZŁS</title>
   <meta name="description" content="Polityka prywatności aplikacji mobilnej Polskiego Związku Łyżwiarstwa Szybkiego (PZŁS)." />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root{
-      /* Brand (PZŁS) */
-      --red:#E32428;
-      --gold:#BF8224;
-      --navy:#191C2F;
-
-      /* Dark PRO look */
-      --bg:#0b0f14;
-      --text:#eaf0ff;
-      --muted:#a9b4c8;
-      --card: rgba(255,255,255,.06);
-      --border: rgba(255,255,255,.12);
-      --shadow: 0 24px 70px rgba(0,0,0,.45);
-      --radius: 18px;
-    }
-
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;
-      font-family: "Jost", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color:var(--text);
-      background:
-        radial-gradient(900px 520px at 10% 10%, rgba(227,36,40,.24), transparent 55%),
-        radial-gradient(900px 520px at 90% 14%, rgba(191,130,36,.18), transparent 58%),
-        radial-gradient(700px 480px at 40% 95%, rgba(25,28,47,.45), transparent 60%),
-        var(--bg);
-      min-height:100vh;
-    }
-
-    a{color:inherit}
-    .wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
-    .hero{
-      border:1px solid var(--border);
-      background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.04));
-      border-radius: var(--radius);
-      padding: 24px 22px;
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(12px);
-    }
-
-    .brand{
-      display:flex;
-      align-items:flex-start;
-      gap:14px;
-      flex-wrap:wrap;
-    }
-    .mark{
-      width:14px;height:14px;border-radius:999px;
-      background: linear-gradient(135deg, var(--red), var(--gold));
-      box-shadow: 0 0 0 6px rgba(227,36,40,.12);
-      margin-top:7px;
-      flex:0 0 auto;
-    }
-    h1{margin:0;font-size:28px;letter-spacing:.2px;line-height:1.15}
-    .sub{margin:8px 0 0;color:var(--muted);line-height:1.55;font-size:15px}
-    .badge{
-      display:inline-block;
-      margin-top:10px;
-      padding:6px 10px;
-      border-radius:999px;
-      border:1px solid var(--border);
-      background: rgba(255,255,255,.04);
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .nav{
-      margin-top: 16px;
-      display:flex;gap:10px;flex-wrap:wrap;
-    }
-    .chip{
-      display:inline-flex;
-      align-items:center;
-      gap:8px;
-      padding:9px 12px;
-      border-radius:999px;
-      border:1px solid var(--border);
-      background: rgba(255,255,255,.04);
-      text-decoration:none;
-      color: var(--muted);
-      font-size: 13px;
-      transition: transform .12s ease, background .12s ease;
-    }
-    .chip:hover{transform: translateY(-1px); background: rgba(255,255,255,.06); color: var(--text);}
-
-    .grid{
-      margin-top: 16px;
-      display:grid;
-      grid-template-columns: 1fr;
-      gap:14px;
-    }
-    .card{
-      border:1px solid var(--border);
-      background: var(--card);
-      border-radius: var(--radius);
-      padding: 18px 18px;
-      backdrop-filter: blur(12px);
-    }
-    .card h2{margin:0 0 10px;font-size:18px}
-    .card p,.card li{margin:0;color:var(--muted);line-height:1.7;font-size:15px}
-    .card p + p{margin-top:10px}
-    ul{margin:10px 0 0;padding-left: 18px}
-    .hl{color:var(--text);font-weight:600}
-
-    .note{
-      margin-top: 10px;
-      padding: 12px 12px;
-      border-radius: 14px;
-      border: 1px solid rgba(227,36,40,.28);
-      background: linear-gradient(180deg, rgba(227,36,40,.12), rgba(255,255,255,.03));
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.6;
-    }
-
-    .ok{
-      border: 1px solid rgba(191,130,36,.28);
-      background: linear-gradient(180deg, rgba(191,130,36,.12), rgba(255,255,255,.03));
-    }
-
-    .footer{
-      margin-top: 18px;
-      color: var(--muted);
-      font-size: 13px;
-      text-align:center;
-      opacity:.9;
-    }
-
-    @media (min-width: 820px){
-      h1{font-size:32px}
-      .grid{grid-template-columns: 1fr 1fr}
-      .span2{grid-column: 1 / -1}
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 
-<body>
+<body id="top">
+  <header><a href="index.html"><strong>PZŁS</strong> <span>Aplikacja mobilna</span></a><a href="contact.html">Pomoc</a></header>
   <main class="wrap">
     <section class="hero" aria-label="Nagłówek polityki prywatności">
       <div class="brand">
-        <div class="mark" aria-hidden="true"></div>
+
         <div>
-          <h1>Polityka prywatności — Aplikacja PZŁS</h1>
+          <h1>Polityka prywatności</h1>
           <p class="sub">
             Dokument opisuje zasady przetwarzania informacji podczas korzystania z aplikacji mobilnej
             Polskiego Związku Łyżwiarstwa Szybkiego (PZŁS).
@@ -170,7 +32,7 @@
         <a class="chip" href="#purpose">Cele</a>
         <a class="chip" href="#providers">Dostawcy</a>
         <a class="chip" href="#thirdparty">Treści zewnętrzne</a>
-        <a class="chip" href="#offline">Offline/cache</a>
+        <a class="chip" href="#offline">Dane offline</a>
         <a class="chip" href="#rights">Prawa</a>
         <a class="chip" href="#contact">Kontakt</a>
       </nav>
@@ -178,25 +40,26 @@
 
     <section class="grid" aria-label="Treść polityki">
       <article class="card span2" id="admin">
-        <h2>1) Administrator</h2>
+        <h2><span class="num">01</span> Administrator</h2>
         <p>
           Administratorem danych jest <span class="hl">Polski Związek Łyżwiarstwa Szybkiego (PZŁS)</span>,
           Al. Wojska Polskiego 17/2, 01-515 Warszawa.
         </p>
         <p>
-          Kontakt w sprawach prywatności: <span class="hl">sekretariat@pzls.pl</span>, tel. <span class="hl">+48 601 328 996</span>.
+          Kontakt w sprawach prywatności: <span class="hl"><a href="mailto:sekretariat@pzls.pl">sekretariat@pzls.pl</a></span>, tel. <span class="hl">+48 601 328 996</span>.
         </p>
       </article>
 
       <article class="card" id="collect">
-        <h2>2) Jakie dane zbiera aplikacja</h2>
+        <h2><span class="num">02</span> Jakie dane zbiera aplikacja</h2>
         <p>
           Aplikacja ma charakter informacyjny (wydarzenia, zawodnicy, rankingi) i <span class="hl">nie wymaga zakładania konta</span>.
           Dane osobowe nie są potrzebne do przeglądania treści sportowych.
         </p>
         <ul>
           <li><span class="hl">Dane podawane przez użytkownika:</span> do przeglądania treści aplikacja nie wymaga imienia, nazwiska, e-maila ani numeru telefonu.</li>
-          <li><span class="hl">Formularz zgłoszeń:</span> opis działania oraz zasady przetwarzania danych znajdziesz na stronie <a href="privacy-contact.html">Prywatność zgłoszeń</a>.</li> aplikacja może zapisywać pobrane treści na urządzeniu, aby działać offline (cache).</li>
+          <li><span class="hl">Formularz zgłoszeń:</span> opis działania oraz zasady przetwarzania danych znajdziesz na stronie <a href="privacy-contact.html">Prywatność zgłoszeń</a>.</li>
+          <li>Aplikacja może zapisywać pobrane treści na urządzeniu, aby działać offline (cache).</li>
         </ul>
 
         <div class="note">
@@ -211,7 +74,7 @@
       </article>
 
       <article class="card" id="purpose">
-        <h2>3) Cele przetwarzania</h2>
+        <h2><span class="num">03</span> Cele przetwarzania</h2>
         <ul>
           <li>Wyświetlanie treści sportowych: kalendarz wydarzeń, lista zawodników, rankingi.</li>
           <li>Zapewnienie stabilności działania aplikacji i usług (obsługa zapytań, bezpieczeństwo, ochrona przed nadużyciami).</li>
@@ -219,7 +82,7 @@
       </article>
 
       <article class="card span2" id="providers">
-        <h2>4) Dostawcy usług (infrastruktura)</h2>
+        <h2><span class="num">04</span> Dostawcy usług (infrastruktura)</h2>
         <p>
           Aplikacja korzysta z usług infrastrukturalnych do przechowywania i dostarczania treści (np. baza danych, hosting).
           Dane są przetwarzane wyłącznie w zakresie niezbędnym do działania aplikacji.
@@ -230,7 +93,7 @@
       </article>
 
       <article class="card span2" id="thirdparty">
-        <h2>5) Treści zewnętrzne (np. linki, wideo)</h2>
+        <h2><span class="num">05</span> Treści zewnętrzne (np. linki, wideo)</h2>
         <p>
           Aplikacja może otwierać zewnętrzne strony internetowe lub odtwarzać materiały wideo (np. w osadzonym widoku przeglądarki).
           W takiej sytuacji dostawcy tych usług mogą przetwarzać dane zgodnie z własnymi politykami prywatności.
@@ -241,7 +104,7 @@
       </article>
 
       <article class="card" id="offline">
-        <h2>6) Działanie offline (cache)</h2>
+        <h2><span class="num">06</span> Działanie offline (cache)</h2>
         <p>
           Aby aplikacja działała szybciej i/lub offline, może zapisywać część wcześniej pobranych treści
           lokalnie na urządzeniu (pamięć aplikacji). Użytkownik może usunąć dane aplikacji w ustawieniach systemu.
@@ -249,7 +112,7 @@
       </article>
 
       <article class="card" id="rights">
-        <h2>7) Twoje prawa</h2>
+        <h2><span class="num">07</span> Twoje prawa</h2>
         <ul>
           <li>Masz prawo do informacji o przetwarzaniu danych.</li>
           <li>Jeśli w konkretnym przypadku przetwarzane byłyby dane osobowe — przysługuje Ci prawo dostępu, sprostowania, usunięcia lub ograniczenia (zgodnie z RODO).</li>
@@ -258,9 +121,9 @@
       </article>
 
       <article class="card span2" id="contact">
-        <h2>8) Kontakt</h2>
+        <h2><span class="num">08</span> Kontakt</h2>
         <p>
-          Pytania dotyczące prywatności i działania aplikacji: <span class="hl">sekretariat@pzls.pl</span>
+          Pytania dotyczące prywatności i działania aplikacji: <span class="hl"><a href="mailto:sekretariat@pzls.pl">sekretariat@pzls.pl</a></span>
         </p>
         <p>
           Administrator: <span class="hl">PZŁS</span>, Al. Wojska Polskiego 17/2, 01-515 Warszawa.
@@ -268,6 +131,7 @@
       </article>
     </section>
 
+    <nav aria-label="Pomoc"><a href="contact.html">Jak zgłosić problem</a><a href="privacy-contact.html">Prywatność zgłoszeń</a><a href="#top">Wróć na górę ↑</a></nav>
     <p class="footer">
       © PZŁS — Polityka prywatności aplikacji mobilnej. Dokument może być aktualizowany wraz ze zmianami funkcji aplikacji.
     </p>
